@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Opening your bin…</title>
+<style>body{font:18px/1.5 system-ui,sans-serif;text-align:center;padding:40px 20px}</style>
+</head>
+<body>
+<p>Opening your bin…</p>
+<p><a id="go" href="https://claude.ai/artifact/9nKKbPKMAunGRTSuu8gh8r">Tap here if nothing happens</a></p>
+<script>
+var hash = /^#b-[a-z0-9]+$/.test(location.hash) ? location.hash : '';
+var to = 'https://claude.ai/artifact/9nKKbPKMAunGRTSuu8gh8r' + hash;
+document.getElementById('go').href = to;
+location.replace(to);
+</script>
+</body>
+</html>
